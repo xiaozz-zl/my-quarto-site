@@ -1,0 +1,44 @@
+
+---
+title: "About"
+---
+
+# 
+
+::: {.columns}
+
+::: {.column width="40%"}
+
+![](images/photo.jpg){width=200px}
+
+:::
+
+::: {.column width="60%"}
+
+## WeiRY
+
+Graduate student at **Huazhong Agricultural University**.
+
+### Research Interests
+
+- Microbial metabolism  
+- Thiamine pyrophosphate (TPP) detection  
+- HPLC analysis  
+
+### Skills
+
+**Laboratory**
+
+- HPLC
+- LC-MS
+- Microbial culture
+
+**Programming**
+
+- R
+- Python
+- Quarto
+
+:::
+
+:::

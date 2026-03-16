@@ -1,0 +1,29 @@
+/* css styles */
+body {
+  background-color: #f8f9fa;
+}
+
+h1 {
+  color: #2c7be5;
+}
+
+.navbar {
+  font-weight: bold;
+}
+
+.profile {
+  border-radius: 50%;
+  border: 3px solid #2c7be5;
+}
+.columns {
+  align-items: center;
+}
+.about-section {
+  align-items: center;
+}
+.profile-img {
+  width: 300px;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+}

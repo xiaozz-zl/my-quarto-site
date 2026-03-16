@@ -1,0 +1,26 @@
+project:
+  type: website
+
+website:
+  title: "XiaoZ"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+
+    right:
+      - icon: github
+        href: https://github.com/
+      - icon: envelope
+        href: mailto:your@email.com
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+

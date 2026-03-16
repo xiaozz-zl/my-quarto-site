@@ -1,0 +1,41 @@
+---
+title: "MyHOME"
+---
+
+# 韦荣耀
+
+![](photo.jpg){width=200px class="profile"}
+
+## Welcome
+
+Welcome to my academic homepage.
+
+I am a graduate student from **Huazhong Agricultural University**.
+
+My research focuses on:
+
+- Microbial metabolism
+- Thiamine pyrophosphate (TPP) detection
+- HPLC analysis
+
+---
+
+## Research Interests
+
+- Microbial metabolic pathways  
+- Vitamin B1 metabolism  
+- Analytical chemistry (HPLC / LC-MS)
+
+---
+
+## News
+
+- 2026 – Started MSc at Huazhong Agricultural University  
+- 2025 – Research on microbial TPP detection
+
+---
+
+## Contact
+
+📧 Email: weizhenyao95@gmail.com
+
